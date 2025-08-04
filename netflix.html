@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Netflix</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: black;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .logo {
+      color: red;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .top-buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    select, .sign-in {
+      padding: 5px 10px;
+      font-size: 14px;
+    }
+
+    .sign-in {
+      background-color: red;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    .main {
+      text-align: center;
+      margin-top: 100px;
+      padding: 20px;
+    }
+
+    .main h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .main h3 {
+      font-weight: normal;
+      margin-bottom: 10px;
+    }
+
+    .main p {
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .form {
+      display: flex;
+      justify-content: center;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    .form input {
+      padding: 10px;
+      border: none;
+      width: 70%;
+    }
+
+    .form button {
+      padding: 10px 20px;
+      background: red;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    @media (max-width: 600px) {
+      .form {
+        flex-direction: column;
+      }
+
+      .form input, .form button {
+        width: 100%;
+        margin: 5px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="logo">NETFLIX</div>
+    <div class="top-buttons">
+      <select>
+        <option>English</option>
+        <option>Hindi</option>
+      </select>
+      <button class="sign-in">Sign In</button>
+    </div>
+  </div>
+
+  <div class="main">
+    <h1>Unlimited movies, TV shows, and more.</h1>
+    <h3>Watch anywhere. Cancel anytime.</h3>
+    <p>Ready to watch? Enter your email to create or restart your membership.</p>
+    <form class="form">
+      <input type="email" placeholder="Email address" required />
+      <button type="submit">Get Started ></button>
+    </form>
+  </div>
+
+</body>
+</html>
